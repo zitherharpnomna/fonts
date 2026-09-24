@@ -1,12 +1,13 @@
-# Nomna Phông chữ
+# Nomna Fonts
 
 ## .otf
-- HanNomGothic
 - HanNomKhai
-- HanNomMinh
 - MiSansL3
 - NomNaTong
 
 ## .ttf
+- HanNomMinh
+- HanNomGothic
 - MinhNguyen
 - GothicNguyen
+- NomnaSans-Z1
