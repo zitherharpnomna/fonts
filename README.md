@@ -8,6 +8,7 @@
 ## .ttf
 - HanNomMinh
 - HanNomGothic
+- LenhThu
 - MinhNguyen
 - GothicNguyen
 - NomnaSans-Z1
